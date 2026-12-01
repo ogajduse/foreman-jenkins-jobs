@@ -74,6 +74,7 @@ pipeline {
                     }
                     environment {
                         JEST_TIMEOUT = 300000
+                        FOREMAN_PATH = "${env.WORKSPACE}/foreman"
                     }
                     steps {
                         dir('foreman') {
